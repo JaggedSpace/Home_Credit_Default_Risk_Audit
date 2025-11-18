@@ -75,4 +75,3 @@ The following files are generated when running the notebook (excluded from git):
 - Training time: ~30-60 minutes for full 10-fold cross-validation
 - Model uses stratified K-fold to maintain target distribution
 - All preprocessing functions are based on the original Kaggle submission
-
